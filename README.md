@@ -1,4 +1,3 @@
-# Spotify-YouTube-Data-Analysis
 # Spotify & YouTube Data Analysis Using Python
 
 ## Project Overview
